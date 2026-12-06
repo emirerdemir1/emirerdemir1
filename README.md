@@ -1,28 +1,63 @@
 # Emir Erdemir
 
-Electrical and Electronics Engineering student at Istanbul Commerce University.
+Electrical and Electronics Engineering undergraduate at **Istanbul Commerce
+University**.
 
-I like the part of engineering where a messy input becomes a clean, checkable
-number: a datasheet becomes a parameter table, a circuit becomes a transfer
-function, a pile of notes becomes one document. Almost everything here is written
-from scratch with the Python standard library — no NumPy, no SciPy — and every
-project ships with a `unittest` suite that runs on GitHub Actions.
+I build small, complete engineering tools - almost always in pure Python, with
+no NumPy and no SciPy - and I test every one of them against hand calculations
+with a `unittest` suite that runs on GitHub Actions. The theme is the
+unglamorous part of electronics work: turning a messy input into a number you
+can actually check.
 
-## Projects
+---
 
-Fifteen projects, from signal processing and control to power systems and the
-computing side of engineering. Every Python project below (except the GUI desktop
-tool and the MATLAB coursework) has a passing test suite.
+## Featured work
+
+Three projects, one for each side of electronics.
+
+### Circuit simulation - [netlist-solver](https://github.com/emirerdemir1/netlist-solver) · 75 tests
+
+A SPICE-style circuit solver written from scratch. It parses a subset of the
+SPICE netlist format and solves it with modified nodal analysis, giving the DC
+operating point and AC small-signal frequency sweeps. The linear solve - real
+and complex Gaussian elimination - is hand-written, and every solution is
+self-checked with a KCL residual and a power balance.
+
+### Control engineering - [control-systems](https://github.com/emirerdemir1/control-systems) · 127 tests
+
+Transfer functions, a Durand-Kerner root finder, Routh-Hurwitz stability with
+exact rational arithmetic, Bode and step responses, and PID design. The
+analytic step responses are cross-checked against a hand-written RK4 simulator,
+and the Routh array handles the degenerate cases (all-zero rows and zero
+pivots) with an auxiliary polynomial.
+
+### Hardware / PCB - [pcb-calc](https://github.com/emirerdemir1/pcb-calc) · 82 tests
+
+The numbers that come up over and over while laying out a board: IPC-2221
+trace width from current and temperature rise, Hammerstad-Jensen microstrip and
+stripline impedance with a width solver, via resistance, current capacity and
+through-plane thermal resistance, plus the usual passive helpers. Validated
+against hand-computed anchors (1 A at a 10 C rise is 0.3004 mm wide; a 3 mm
+microstrip on 1.6 mm FR-4 is about 50 ohm).
+
+---
+
+## All projects
+
+**22 public repositories.** Every Python project below ships a passing test
+suite; the two without a count are the GUI desktop tool and the MATLAB/Simulink
+work.
 
 ### Signals, circuits and control
 
 | Repository | What it is | Tests |
 |---|---|---:|
-| [signal-lab](https://github.com/emirerdemir1/signal-lab) | DFT, radix-2 FFT, window functions and windowed-sinc FIR design, from scratch. | 60 |
+| [netlist-solver](https://github.com/emirerdemir1/netlist-solver) | SPICE-style solver, MNA, DC operating point and AC sweeps. | 75 |
+| [control-systems](https://github.com/emirerdemir1/control-systems) | Transfer functions, Routh-Hurwitz, Bode/step, PID design. | 127 |
+| [signal-lab](https://github.com/emirerdemir1/signal-lab) | DFT, radix-2 FFT, window functions and windowed-sinc FIR design. | 60 |
 | [filter-design](https://github.com/emirerdemir1/filter-design) | RC, RL and RLC filter analysis, Butterworth order selection, Bode plots. | 48 |
 | [rlc-response](https://github.com/emirerdemir1/rlc-response) | Analytic step and Bode response for second-order RLC circuits. | 37 |
 | [tline](https://github.com/emirerdemir1/tline) | Transmission lines: reflection coefficient, VSWR, quarter-wave and stub matching. | 47 |
-| [control-systems](https://github.com/emirerdemir1/control-systems) | Transfer functions, Durand-Kerner roots, Routh-Hurwitz, Bode and step response, PID. | 127 |
 
 ### Communications and coding theory
 
@@ -35,24 +70,32 @@ tool and the MATLAB coursework) has a passing test suite.
 
 | Repository | What it is | Tests |
 |---|---|---:|
-| [logic-minimizer](https://github.com/emirerdemir1/logic-minimizer) | Quine-McCluskey boolean minimiser with an exact Petrick cover. | 68 |
-| [netlist-solver](https://github.com/emirerdemir1/netlist-solver) | Dependency-free SPICE-style solver: DC operating point and AC sweeps via MNA. | 75 |
 | [pcb-calc](https://github.com/emirerdemir1/pcb-calc) | IPC-2221 trace width, microstrip/stripline impedance, via current and thermal. | 82 |
-| [matlab-simulink-projects](https://github.com/emirerdemir1/matlab-simulink-projects) | MATLAB + Simulink coursework, each with a technical report. | - |
+| [logic-minimizer](https://github.com/emirerdemir1/logic-minimizer) | Quine-McCluskey boolean minimiser with an exact Petrick cover. | 68 |
+| [matlab-simulink-projects](https://github.com/emirerdemir1/matlab-simulink-projects) | MATLAB and Simulink models: scripted sweeps, parameter studies, RLC transient. | - |
 
-### Energy
+### Energy and power
 
 | Repository | What it is | Tests |
 |---|---|---:|
+| [power-flow](https://github.com/emirerdemir1/power-flow) | Power-system load flow: Y-bus, Newton-Raphson and Gauss-Seidel. | 129 |
 | [photovoltaic-model](https://github.com/emirerdemir1/photovoltaic-model) | Single-diode solar-cell model: I-V/P-V curves, irradiance and temperature, MPPT. | 94 |
 
 ### Scientific computing and data tools
 
 | Repository | What it is | Tests |
 |---|---|---:|
-| [numerical-methods](https://github.com/emirerdemir1/numerical-methods) | Root finding, integration, ODE solvers, linear systems and interpolation. | 112 |
+| [graph-lab](https://github.com/emirerdemir1/graph-lab) | Traversal, shortest paths, MST, topological sort, SCC, max flow, SVG. | 198 |
+| [crypto-lab](https://github.com/emirerdemir1/crypto-lab) | AES, RSA, SHA-256, HMAC, Diffie-Hellman and classical ciphers. | 178 |
+| [ml-lab](https://github.com/emirerdemir1/ml-lab) | Regression, logistic regression, kNN, k-means, trees, naive Bayes. | 177 |
+| [image-lab](https://github.com/emirerdemir1/image-lab) | PPM/PGM I/O, filters, edges, histograms, transforms, dithering. | 170 |
+| [geometry-lab](https://github.com/emirerdemir1/geometry-lab) | Convex hulls, segment intersection, point-in-polygon, triangulation. | 145 |
+| [numerical-methods](https://github.com/emirerdemir1/numerical-methods) | Root finding, integration, ODE solvers, linear systems, interpolation. | 112 |
+| [statistics-lab](https://github.com/emirerdemir1/statistics-lab) | Distributions, confidence intervals, hypothesis tests, regression. | 111 |
 | [datasheet-extract](https://github.com/emirerdemir1/datasheet-extract) | Pulls parameter tables out of component datasheets into CSV or JSON. | 24 |
 | [Markdown-Merger](https://github.com/emirerdemir1/Markdown-Merger) | Desktop app that merges Markdown files into one Word / PDF / Excel document. | - |
+
+---
 
 ## Interests
 
@@ -64,7 +107,7 @@ tool and the MATLAB coursework) has a passing test suite.
 
 ## Tools
 
-Python · MATLAB / Simulink · Git · Markdown
+Python | MATLAB / Simulink | Git | Markdown
 
 ## Contact
 
