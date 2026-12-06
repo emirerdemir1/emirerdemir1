@@ -43,7 +43,7 @@ microstrip on 1.6 mm FR-4 is about 50 ohm).
 
 ## All projects
 
-**10 public repositories.** Every one ships a passing `unittest` suite.
+Every project below ships a passing `unittest` suite.
 
 ### Circuits, control and signals
 
