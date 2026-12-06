@@ -44,7 +44,7 @@ microstrip on 1.6 mm FR-4 is about 50 ohm).
 
 ## All projects
 
-**22 public repositories.** Every Python project below ships a passing test
+**28 public repositories.** Every Python project below ships a passing test
 suite; the two without a count are the GUI desktop tool and the MATLAB/Simulink
 work.
 
@@ -66,20 +66,35 @@ work.
 | [comm-lab](https://github.com/emirerdemir1/comm-lab) | AM/FM/ASK/FSK/BPSK/QPSK, an AWGN channel and Monte-Carlo BER curves. | 119 |
 | [error-correcting-codes](https://github.com/emirerdemir1/error-correcting-codes) | Hamming, SECDED, repetition and CRC-8/16/32 over GF(2). | 109 |
 
-### Digital design and hardware
+### Power electronics, energy and drives
+
+| Repository | What it is | Tests |
+|---|---|---:|
+| [smps-design](https://github.com/emirerdemir1/smps-design) | Buck, boost, buck-boost and flyback design: duty, L/C sizing, losses, compensator. | 150 |
+| [battery-lab](https://github.com/emirerdemir1/battery-lab) | Li-ion OCV-SOC, 1-RC model, CC/CV charging, SOC and EKF, packs and thermal. | 164 |
+| [power-flow](https://github.com/emirerdemir1/power-flow) | Power-system load flow: Y-bus, Newton-Raphson and Gauss-Seidel. | 129 |
+| [motor-control](https://github.com/emirerdemir1/motor-control) | Clarke/Park, field-oriented control, SVPWM and six-step commutation. | 115 |
+| [photovoltaic-model](https://github.com/emirerdemir1/photovoltaic-model) | Single-diode solar-cell model: I-V/P-V curves, irradiance and temperature, MPPT. | 94 |
+
+### Digital design, hardware and embedded
 
 | Repository | What it is | Tests |
 |---|---|---:|
 | [pcb-calc](https://github.com/emirerdemir1/pcb-calc) | IPC-2221 trace width, microstrip/stripline impedance, via current and thermal. | 82 |
 | [logic-minimizer](https://github.com/emirerdemir1/logic-minimizer) | Quine-McCluskey boolean minimiser with an exact Petrick cover. | 68 |
-| [matlab-simulink-projects](https://github.com/emirerdemir1/matlab-simulink-projects) | MATLAB and Simulink models: scripted sweeps, parameter studies, RLC transient. | - |
+| [matlab-simulink-projects](https://github.com/emirerdemir1/matlab-simulink-projects) | MATLAB and Simulink models: scripted sweeps, parameter study, RLC transient. | - |
 
-### Energy and power
+### Networks and systems
 
 | Repository | What it is | Tests |
 |---|---|---:|
-| [power-flow](https://github.com/emirerdemir1/power-flow) | Power-system load flow: Y-bus, Newton-Raphson and Gauss-Seidel. | 129 |
-| [photovoltaic-model](https://github.com/emirerdemir1/photovoltaic-model) | Single-diode solar-cell model: I-V/P-V curves, irradiance and temperature, MPPT. | 94 |
+| [packet-lab](https://github.com/emirerdemir1/packet-lab) | Ethernet, IPv4, ICMP, UDP, TCP and HTTP parsing/building and checksums. | 210 |
+
+### Languages and tooling
+
+| Repository | What it is | Tests |
+|---|---|---:|
+| [tiny-lang](https://github.com/emirerdemir1/tiny-lang) | A language from scratch: lexer, recursive-descent parser, bytecode compiler, stack VM. | 222 |
 
 ### Scientific computing and data tools
 
@@ -89,6 +104,7 @@ work.
 | [crypto-lab](https://github.com/emirerdemir1/crypto-lab) | AES, RSA, SHA-256, HMAC, Diffie-Hellman and classical ciphers. | 178 |
 | [ml-lab](https://github.com/emirerdemir1/ml-lab) | Regression, logistic regression, kNN, k-means, trees, naive Bayes. | 177 |
 | [image-lab](https://github.com/emirerdemir1/image-lab) | PPM/PGM I/O, filters, edges, histograms, transforms, dithering. | 170 |
+| [quantum-lab](https://github.com/emirerdemir1/quantum-lab) | State-vector simulator: gates, measurement, QFT and Grover. | 159 |
 | [geometry-lab](https://github.com/emirerdemir1/geometry-lab) | Convex hulls, segment intersection, point-in-polygon, triangulation. | 145 |
 | [numerical-methods](https://github.com/emirerdemir1/numerical-methods) | Root finding, integration, ODE solvers, linear systems, interpolation. | 112 |
 | [statistics-lab](https://github.com/emirerdemir1/statistics-lab) | Distributions, confidence intervals, hypothesis tests, regression. | 111 |
@@ -100,9 +116,9 @@ work.
 ## Interests
 
 - Signal processing, control systems and communications
-- Power systems and renewable energy
+- Power electronics, power systems and renewable energy
 - Numerical methods, algorithms and data structures from scratch
-- Digital design and hardware description
+- Digital design, embedded systems and hardware description
 - Applying LLMs to real engineering workflows: datasheets, lab reports, test logs
 
 ## Tools
