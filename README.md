@@ -6,7 +6,7 @@ I like the part of engineering where a messy input becomes a clean, checkable
 number: a datasheet becomes a parameter table, a circuit becomes a transfer
 function, a pile of notes becomes one document. Almost everything here is written
 from scratch with the Python standard library — no NumPy, no SciPy — and every
-project ships with a \`unittest\` suite that runs on GitHub Actions.
+project ships with a `unittest` suite that runs on GitHub Actions.
 
 ## Projects
 
