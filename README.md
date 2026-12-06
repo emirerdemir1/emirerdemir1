@@ -2,19 +2,28 @@
 
 Electrical and Electronics Engineering student at Istanbul Commerce University.
 
-I build small, practical tools — mostly in Python — for the boring parts of
-engineering work: merging documents, converting formats, automating the steps
-nobody wants to repeat by hand.
+I like the part of engineering where a messy input becomes a clean, checkable
+number: a datasheet becomes a parameter table, a circuit becomes a transfer
+function, a pile of notes becomes one document.
+
+## Projects
+
+| Repository | What it is |
+|---|---|
+| [rlc-response](https://github.com/emirerdemir1/rlc-response) | Analytic step and Bode response for second-order RLC circuits. Pure Python, 37 tests. |
+| [datasheet-extract](https://github.com/emirerdemir1/datasheet-extract) | Pulls parameter tables out of component datasheets into CSV or JSON, with an evaluation harness. |
+| [eng151-matlab-projects](https://github.com/emirerdemir1/eng151-matlab-projects) | Four MATLAB + Simulink course projects: signal plot, stepwise matrix inversion, R-L sweep, RLC transient. |
+| [Markdown-Merger](https://github.com/emirerdemir1/Markdown-Merger) | Desktop app that merges Markdown files into one Word / PDF / Excel document. |
 
 ## Interests
 
-- Document automation and structured data extraction
-- Signal processing and embedded systems (coursework)
+- Circuit analysis and control systems
+- Structured data extraction from engineering documents
 - Applying LLMs to real engineering workflows: datasheets, lab reports, test logs
 
 ## Tools
 
-Python · Git · Markdown
+Python · MATLAB / Simulink · Git · Markdown
 
 ## Contact
 
