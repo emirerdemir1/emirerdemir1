@@ -44,7 +44,7 @@ microstrip on 1.6 mm FR-4 is about 50 ohm).
 
 ## All projects
 
-**28 public repositories.** Every Python project below ships a passing test
+**33 public repositories.** Every Python project below ships a passing test
 suite; the two without a count are the GUI desktop tool and the MATLAB/Simulink
 work.
 
@@ -56,13 +56,15 @@ work.
 | [control-systems](https://github.com/emirerdemir1/control-systems) | Transfer functions, Routh-Hurwitz, Bode/step, PID design. | 127 |
 | [signal-lab](https://github.com/emirerdemir1/signal-lab) | DFT, radix-2 FFT, window functions and windowed-sinc FIR design. | 60 |
 | [filter-design](https://github.com/emirerdemir1/filter-design) | RC, RL and RLC filter analysis, Butterworth order selection, Bode plots. | 48 |
+| [opamp-lab](https://github.com/emirerdemir1/opamp-lab) | Ideal and non-ideal op-amp gains, Sallen-Key filters, noise and stability. | 188 |
 | [rlc-response](https://github.com/emirerdemir1/rlc-response) | Analytic step and Bode response for second-order RLC circuits. | 37 |
 | [tline](https://github.com/emirerdemir1/tline) | Transmission lines: reflection coefficient, VSWR, quarter-wave and stub matching. | 47 |
 
-### Communications and coding theory
+### RF, communications and coding
 
 | Repository | What it is | Tests |
 |---|---|---:|
+| [rf-tools](https://github.com/emirerdemir1/rf-tools) | Free-space path loss, Friis, VSWR/return loss, L/Pi matching, skin depth, noise figure. | 144 |
 | [comm-lab](https://github.com/emirerdemir1/comm-lab) | AM/FM/ASK/FSK/BPSK/QPSK, an AWGN channel and Monte-Carlo BER curves. | 119 |
 | [error-correcting-codes](https://github.com/emirerdemir1/error-correcting-codes) | Hamming, SECDED, repetition and CRC-8/16/32 over GF(2). | 109 |
 
@@ -74,12 +76,15 @@ work.
 | [battery-lab](https://github.com/emirerdemir1/battery-lab) | Li-ion OCV-SOC, 1-RC model, CC/CV charging, SOC and EKF, packs and thermal. | 164 |
 | [power-flow](https://github.com/emirerdemir1/power-flow) | Power-system load flow: Y-bus, Newton-Raphson and Gauss-Seidel. | 129 |
 | [motor-control](https://github.com/emirerdemir1/motor-control) | Clarke/Park, field-oriented control, SVPWM and six-step commutation. | 115 |
+| [magnetics](https://github.com/emirerdemir1/magnetics) | Core geometry, Faraday/energy turns, Steinmetz loss, wire sizing, flyback design. | 171 |
 | [photovoltaic-model](https://github.com/emirerdemir1/photovoltaic-model) | Single-diode solar-cell model: I-V/P-V curves, irradiance and temperature, MPPT. | 94 |
 
 ### Digital design, hardware and embedded
 
 | Repository | What it is | Tests |
 |---|---|---:|
+| [firmware-lab](https://github.com/emirerdemir1/firmware-lab) | Register-level MCU peripherals (GPIO, timer/PWM, UART, SPI, I2C, ADC, IRQ). | 260 |
+| [sensor-fusion](https://github.com/emirerdemir1/sensor-fusion) | Kalman/EKF, complementary filter, IMU orientation and GPS/IMU fusion. | 155 |
 | [pcb-calc](https://github.com/emirerdemir1/pcb-calc) | IPC-2221 trace width, microstrip/stripline impedance, via current and thermal. | 82 |
 | [logic-minimizer](https://github.com/emirerdemir1/logic-minimizer) | Quine-McCluskey boolean minimiser with an exact Petrick cover. | 68 |
 | [matlab-simulink-projects](https://github.com/emirerdemir1/matlab-simulink-projects) | MATLAB and Simulink models: scripted sweeps, parameter study, RLC transient. | - |
@@ -107,7 +112,7 @@ work.
 | [quantum-lab](https://github.com/emirerdemir1/quantum-lab) | State-vector simulator: gates, measurement, QFT and Grover. | 159 |
 | [geometry-lab](https://github.com/emirerdemir1/geometry-lab) | Convex hulls, segment intersection, point-in-polygon, triangulation. | 145 |
 | [numerical-methods](https://github.com/emirerdemir1/numerical-methods) | Root finding, integration, ODE solvers, linear systems, interpolation. | 112 |
-| [statistics-lab](https://github.com/emirerdemir1/statistics-lab) | Distributions, confidence intervals, hypothesis tests, regression. | 111 |
+| [statistics-lab](https://github.com/emirerdemir1/statistics-lab) | Distributions, confidence intervals, hypothesis tests, regression. | 113 |
 | [datasheet-extract](https://github.com/emirerdemir1/datasheet-extract) | Pulls parameter tables out of component datasheets into CSV or JSON. | 24 |
 | [Markdown-Merger](https://github.com/emirerdemir1/Markdown-Merger) | Desktop app that merges Markdown files into one Word / PDF / Excel document. | - |
 
@@ -117,8 +122,10 @@ work.
 
 - Signal processing, control systems and communications
 - Power electronics, power systems and renewable energy
-- Numerical methods, algorithms and data structures from scratch
+- Analog and RF design, and magnetic components
 - Digital design, embedded systems and hardware description
+- State estimation and sensor fusion for embedded systems
+- Numerical methods, algorithms and data structures from scratch
 - Applying LLMs to real engineering workflows: datasheets, lab reports, test logs
 
 ## Tools
